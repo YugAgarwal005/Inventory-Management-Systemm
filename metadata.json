@@ -1,0 +1,6 @@
+{
+  "name": "StockSage Inventory Management System",
+  "description": "A beautiful, premium full-stack inventory management system with sales logging, restock flows, and standard MongoDB database integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
