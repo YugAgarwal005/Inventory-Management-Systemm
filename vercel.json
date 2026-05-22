@@ -4,16 +4,31 @@
     {
       "src": "server.js",
       "use": "@vercel/node"
+    },
+    {
+      "src": "package.json",
+      "use": "@vercel/static-build",
+      "config": {
+        "distDir": "dist"
+      }
     }
   ],
   "routes": [
     {
       "src": "/api/(.*)",
-      "dest": "server.js font-mono"
+      "dest": "server.js"
+    },
+    {
+      "src": "/assets/(.*)",
+      "dest": "/assets/$1"
+    },
+    {
+      "src": "/inventory-logistics-warehouse-svgrepo-com.svg",
+      "dest": "/inventory-logistics-warehouse-svgrepo-com.svg"
     },
     {
       "src": "/(.*)",
-      "dest": "$1"
+      "dest": "/index.html"
     }
   ]
 }

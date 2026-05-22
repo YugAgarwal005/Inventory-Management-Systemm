@@ -2,7 +2,6 @@ import express from "express";
 import path from "path";
 import jwt from "jsonwebtoken";
 import dotenv from "dotenv";
-import { createServer as createViteServer } from "vite";
 import dbHelper from "./db-handler.js";
 
 dotenv.config();
@@ -277,6 +276,7 @@ async function startServer() {
   if (process.env.NODE_ENV !== "production") {
     // Development mode: Integrate Vite Dev Server middleware
     console.log("Starting server in DEVELOPMENT mode with Vite middleware...");
+    const { createServer: createViteServer } = await import("vite");
     const vite = await createViteServer({
       server: { middlewareMode: true },
       appType: "spa",
@@ -298,3 +298,5 @@ async function startServer() {
 }
 
 startServer();
+
+export default app;
