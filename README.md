@@ -1,20 +1,70 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Inventory Management System
 
-# Run and deploy your AI Studio app
+A beautiful, premium full-stack inventory management system designed with modern styling, seamless animations, and clean workflows. 
 
-This contains everything you need to run your app locally.
+🔗 **Live Deployment:** [https://inventory-management-systemm-nine.vercel.app/](https://inventory-management-systemm-nine.vercel.app/)
 
-View your app in AI Studio: https://ai.studio/apps/a822c3bb-a4e0-4e58-8a28-bb2d09f89ece
+---
 
-## Run Locally
+## 🌟 Key Features
 
-**Prerequisites:**  Node.js
+- **Product Management:** Add, edit, and track inventory products with high resolution details.
+- **Role-Based Access Control:** Distinct roles for administrators and staff members to govern actions.
+- **Restock & Logistics Flow:** Direct tracking of restock arrivals, supplier updates, and physical warehousing states.
+- **Sales Logging & Analytics:** Automatic updates to inventory quantities upon sales logs with visual metrics.
+- **Polished Visual Interface:** Stylized typography using Inter and JetBrains Mono, soft layouts, micro-animations via `motion`, and fully responsive views.
+- **Secure Persistence:** Powered by MongoDB for cloud-scalable, real-time database management and JWT for stateful authorization.
 
+---
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 🛠️ Technology Stack
+
+- **Frontend:** React 19, Vite 6, Tailwind CSS v4
+- **Animations:** Motion (motion/react)
+- **Icons:** Lucide React
+- **Backend:** Express, Node.js
+- **Database:** MongoDB Atlas via Mongoose
+- **Security:** JSON Web Tokens (JWT), bcryptjs password hashing
+- **Deployment & Hosting:** Vercel Serverless Functions (as configured in `vercel.json`)
+
+---
+
+## 🔑 Environment Variables Setup
+
+Configure the following environment variables to run this application:
+
+```env
+# MongoDB Connection URI (such as MongoDB Atlas connection string)
+MONGODB_URI=your_mongodb_connection_string
+
+# Secret key used for signing and verifying JSON Web Tokens
+JWT_SECRET=your_jwt_secret_key
+
+# Default Administrator login credentials (optional overrides)
+ADMIN_USER_ID=crayon
+ADMIN_PASSWORD=iiitbbsr
+```
+
+---
+
+## 🚀 Quick Start (Local Development)
+
+### 1. Clone the repository and install dependencies
+```bash
+npm install
+```
+
+### 2. Configure Environment variables
+Create a `.env` file at the root of the project with your database URIs and secrets.
+
+### 3. Run the Development Server
+```bash
+npm run dev
+```
+Open [http://localhost:3000](http://localhost:3000) inside your web browser to interact with the application.
+
+### 4. Direct Production Build
+```bash
+npm run build
+npm start
+```

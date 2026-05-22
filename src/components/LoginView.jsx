@@ -185,13 +185,7 @@ export default function LoginView({ onLoginSuccess, apiBaseUrl }) {
           </p>
         )}
 
-        <div style={{ marginTop: "24px", paddingTop: "14px", borderTop: "1px dashed #cbd5e1", textAlign: "center" }}>
-          <span className="muted" style={{ fontSize: "11px", fontFamily: "var(--font-mono)", display: "block" }}>
-            DEVELOPMENT MODE ACCOUNTS:<br />
-            <strong style={{ color: "#312e81" }}>Admin:</strong> crayon / iiitbbsr<br />
-            <strong style={{ color: "#312e81" }}>Staff:</strong> staff1 / staff123
-          </span>
-        </div>
+
       </section>
     </div>
   );
